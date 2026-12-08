@@ -1,0 +1,16 @@
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.o
+*.a
+.pytest_cache/
+runs/
+*.ckpt
+*.pt
+.cache/
+.DS_Store
